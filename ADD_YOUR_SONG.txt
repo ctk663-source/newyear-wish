@@ -1,0 +1,3 @@
+The uploaded replacement song is included as song.m4a.
+The website is already configured to play it after the passcode is entered.
+Before sharing, edit SECRET_PASSCODE and PERSONAL_MESSAGE near the top of script.js if needed.

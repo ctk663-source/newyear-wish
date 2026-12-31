@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#09091d">
+  <title>For DEW · New Year 2027</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <audio id="song" src="song.m4a" preload="auto" loop></audio>
+  <div class="stars" aria-hidden="true"></div>
+  <main>
+    <section class="scene active" id="s1">
+      <div class="eyebrow">A LITTLE SECRET IS WAITING</div>
+      <div class="orb">✦</div><h1>Just for <em>DEW</em></h1>
+      <p class="muted">A little midnight surprise, made with care.</p>
+      <div class="lock">
+        <label for="pass">ENTER THE SECRET PASSCODE</label>
+        <input id="pass" type="password" placeholder="Your secret code" autocomplete="off">
+        <button id="unlock">Unlock the magic <span>↗</span></button>
+        <p class="error" id="error"></p>
+      </div>
+      <div class="tiny">MADE FOR DEW · 2027</div>
+    </section>
+
+    <section class="scene" id="s2">
+      <div class="eyebrow">THE MOMENT IS ALMOST HERE</div>
+      <p class="muted">Take a deep breath. A new chapter begins in…</p>
+      <div class="count" id="count">5</div><div class="count-label">SECONDS TO MAGIC</div>
+    </section>
+
+    <section class="scene" id="s3">
+      <div class="eyebrow">A BRAND NEW CHAPTER BEGINS</div>
+      <div class="year">2027</div><h1>Happy New Year,<br><em>DEW!</em></h1>
+      <p class="muted">May this year bring you beautiful moments and bright beginnings.</p>
+      <div class="fireworks" aria-hidden="true">✦　✧　✦　✧　✦</div>
+      <button class="next" data-next="4">Continue the magic ↓</button>
+    </section>
+
+    <section class="scene" id="s4">
+      <div class="eyebrow">A LITTLE HAPPINESS FOR YOU</div>
+      <div class="heart-stage"><div class="big-heart">♥</div><span>✧</span><span>♡</span><span>✦</span></div>
+      <h1>Keep shining,<br><em>DEW.</em></h1>
+      <p class="muted">Never forget how much good you can bring into the world.</p>
+      <button class="next" data-next="5">Next surprise ↓</button>
+    </section>
+
+    <section class="scene" id="s5">
+      <div class="eyebrow">A PRESENT, JUST FOR YOU</div>
+      <div class="gift-wrap" id="gift" role="button" tabindex="0" aria-label="Open gift">
+        <div class="gift-bow">✧</div><div class="gift-lid"></div><div class="gift-box"><span>DEW</span></div>
+      </div>
+      <h1 id="giftTitle">A little gift</h1>
+      <p class="muted" id="giftText">Tap the gift to open your surprise.</p>
+      <button class="next hidden" id="giftNext" data-next="6">Keep going ↓</button>
+    </section>
+
+    <section class="scene" id="s6">
+      <div class="eyebrow">A WISH FROM THE HEART</div>
+      <div class="garden">🌹　🦋　✧　🌸</div>
+      <h1>May your days be<br><em>beautiful.</em></h1>
+      <p class="muted">May you find reasons to smile, courage for every challenge, and people who genuinely appreciate you.</p>
+      <div class="petals" aria-hidden="true">✿　❀　✿　❀　✿</div>
+      <button class="next" data-next="7">One more thing… ↓</button>
+    </section>
+
+    <section class="scene" id="s7">
+      <div class="eyebrow">SOMETHING I WANTED TO TELL YOU</div>
+      <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open letter"><div class="flap"></div><div class="seal">D</div><span>FOR DEW</span></div>
+      <h1 id="letterHeading">A letter for you</h1>
+      <p class="muted" id="letterHint">Tap the envelope when you're ready.</p>
+      <div class="letter hidden" id="letter">
+        <div class="letter-top">A LITTLE NOTE FOR DEW</div>
+        <p id="letterMessage">Dear DEW,<br><br>[YOUR PERSONAL MESSAGE GOES HERE]<br><br>Wishing you a year filled with happiness, peace, laughter and wonderful memories.<br><br>Happy New Year 2027! ✨</p>
+        <div class="signature">— From CKT ♡</div>
+      </div>
+      <button class="next hidden" id="letterNext" data-next="8">See the final surprise ↓</button>
+    </section>
+
+    <section class="scene" id="s8">
+      <div class="final-glow">✧</div><div class="eyebrow">HERE'S TO YOUR 2027</div>
+      <div class="year">2027</div><h1>Stay wonderful,<br><em>DEW.</em></h1>
+      <p class="muted">New year. New memories. A thousand little reasons to smile.</p>
+      <div class="final-line">HAPPY NEW YEAR ♡</div>
+      <button class="restart" id="restart">Replay the surprise ↻</button>
+      <div class="tiny">A SMALL SURPRISE · MADE WITH CARE</div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body></html>
